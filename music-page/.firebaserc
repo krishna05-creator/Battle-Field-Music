@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "battlelol",
+    "dist": "battlelol"
+  },
+  "targets": {},
+  "etags": {}
+}
